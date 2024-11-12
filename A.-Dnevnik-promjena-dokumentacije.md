@@ -6,3 +6,4 @@
 |0.4|Napravljena baza podataka, dodan opis tablica i dijagram baze podataka.|Damjan Popović, Roko Markov|5.11.2024|
 |0.5|Dodani novi sevencijski dijagrami i dijagrami obrazaca uporabe.|Jana Gazdek|5.11.2024|
 |0.6|Napravljen predložak za arhitekturu i dizajn sustava.|Jana Gazdek|11.11.2024|
+|0.7|Dodani opis i obrazloženje arhitektura sustava. Dodana organizacija sustava i aplikacije, dodani dijagrami razreda.|Juraj Čižić, Jana Jovanović, Roko Markov, Damjan Popović, Filip Vuletić-Antić|12.11.2024|
