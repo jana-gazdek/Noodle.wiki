@@ -36,17 +36,24 @@ ii. Dogovoren plan rada - razrada i rokovi za dodijeljene zadatke
 7. sastanak: <br/>
 * Datum: 10. prosinca 2024.
 * Prisustvovali: J.Čižić, J.Gazdek, S.Horvatić, J.Jovanović, D.Popović, F.Vuletić-Antić
-* Teme sastanka: <br/> i. Revizija posla koji smo dosad napravili - na što se trebamo više fokusirati, što smo mogli bolje  <br/> ii. Dogovor i plan rada za 2. ciklus - podjela poslova, istraživanje o algoritmu za generiranje rasporeda <br/> 
+* Teme sastanka: <br/> i. Revizija posla koji smo do sad napravili - na što se trebamo više fokusirati, što smo mogli bolje  <br/> ii. Dogovor i plan rada za 2. ciklus - podjela poslova, istraživanje o algoritmu za generiranje rasporeda <br/> 
+
+8. sastanak: <br/>
+* Datum: 9. siječnja 2025.
+* Prisustvovali: J.Gazdek, S.Horvatić, J.Jovanović, R.Markov, D.Popović, F.Vuletić-Antić
+* Teme sastanka: <br/> i. Pregled svega što smo uspjeli implementirati - pregled funkcionalnosti aplikacije i odrađenih zahtjeva<br/>
+ii. Dogovor za usavršavanje alfa verzije aplikacije - ostale funkcionalnosti koje treba dodati u aplikaciju i popravak pogrešaka<br/>
+iii. Dogovor za ispitivanje aplikacije - kako provesti i dokumentirati ispitivanje <br/>
 
 # Plan rada
-|Zadatak|14.10-21.10|21.10-28.10|28.10-3.11|3.11-11.11|11.11-15.11|10.12-18.12|
-|-----|-----|-----|-----|-----|-----|-----|
-|Planiranje|Razumjeti ideju projekta i postaviti osnovne ciljeve, podjela poslova|Razraditi zahtjeve i implementaciju sustava, pisati potrebnu dokumentaciju|Nadopunjavanje dokumentacije, detaljnija razrada zahtjeva, izrada baze podataka|Izrada Figma sučelja i razrada baze podataka|Finalni dogovori za izradu frontenda i backenda te deployment aplikacije|Plan rada za 2. ciklus|
-|Dokumentiranje|Napraviti predložak, napisati opis projektnog zadatka|Napisati analizu zahtjeva i specifikacije zahtjeva sustava|Usavršiti zahtjeve i UML dijagrame|Dodati arhitekturu i dizajn sustava|Razrada arhitekture i dovršavanje dokumentacije za 1. reviziju|Popravljene pogreške iz prve predaje|
-|Izrada baze podataka|||Započeti izradu baze podataka|Nadopuna baze podataka po potrebi||Razrada baze podataka|
-|Frontend||||Napraviti login i homepage|Deployment frontenda|Nastavak rada na frontendu|
-|Backend||||Implementirati login putem sustava za autentifikaciju|Deployment backenda|Nastavak rada na backendu|
-|Deployment|||||Omogućiti deployment aplikacije||
+|Zadatak|14.10-21.10|21.10-28.10|28.10-3.11|3.11-11.11|11.11-15.11|10.12-18.12|18.12-5.1|5.1-15.1|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Planiranje|Razumjeti ideju projekta i postaviti osnovne ciljeve, podjela poslova|Razraditi zahtjeve i implementaciju sustava, pisati potrebnu dokumentaciju|Nadopunjavanje dokumentacije, detaljnija razrada zahtjeva, izrada baze podataka|Izrada Figma sučelja i razrada baze podataka|Finalni dogovori za izradu frontenda i backenda te deployment aplikacije|Plan rada za 2. ciklus|||
+|Dokumentiranje|Napraviti predložak, napisati opis projektnog zadatka|Napisati analizu zahtjeva i specifikacije zahtjeva sustava|Usavršiti zahtjeve i UML dijagrame|Dodati arhitekturu i dizajn sustava|Razrada arhitekture i dovršavanje dokumentacije za 1. reviziju|Popravljene pogreške iz prve predaje||Preurediti dokumentaciju da odgovara novom predlošku|
+|Izrada baze podataka|||Započeti izradu baze podataka|Nadopuna baze podataka po potrebi||Razrada baze podataka|Razrada i testiranje baze podataka|Razrada i testiranje baze podataka|
+|Frontend||||Napraviti login i homepage|Deployment frontenda|Nastavak rada na frontendu|Dodati fronted za ostatak aplikacije|Ispitivanje i popravak frontenda|
+|Backend||||Implementirati login putem sustava za autentifikaciju|Deployment backenda|Nastavak rada na backendu|Dodati backend za ostatak aplikacije|Ispitivanje i popravak backenda|
+|Deployment|||||Omogućiti deployment aplikacije||||
 # Tablica aktivnosti
 **_Kontinuirano osvježavanje_**<br/><br/>
 _Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po aktivnosti._
