@@ -80,7 +80,7 @@ _Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe p
 |Popis literature||0.5|
 |_Dodatne stavke kako smo podijelili izradu aplikacije_|
 |_Izrada baze podataka_|||||5|5|
-|_Spajanje s bazom podataka_|
+|_Spajanje s bazom podataka_|||||5|5|
 |_Backend_|10||||||3|
 |_Frontend_|||9|2|
 |_Figma_|||1|3|
