@@ -82,7 +82,7 @@ _Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe p
 |_Izrada baze podataka_|||||5|5|
 |_Spajanje s bazom podataka_|||||5|5|
 |_Backend_|10||||||3|
-|_Frontend_|||9|2|
+|_Frontend_|||30|2|
 |_Figma_|||1|3|
 # Dijagram pregleda promjena
 Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom na stavku Contributors.
