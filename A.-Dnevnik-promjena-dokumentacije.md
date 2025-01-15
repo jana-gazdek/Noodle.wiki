@@ -11,5 +11,6 @@
 |0.9|Revizija cijele dokumentacije.|Jana Gazdek|14.11.2024|
 |0.10|Dodani ostali dijagrami razreda.|Siniša Horvatić|15.11.2024|
 |1.0|Dovršena verzija dokumentacije s dijelovima bitnim za 1. reviziju.|Jana Gazdek|15.11.2024|
-|1.1|Popravljene pogreške iz 1. revizije|Jana Gazdek|10.12.2024|
-|1.2|Dodana nova poglavlja i prepravljen ostatak dokumentacije prema novoj verziji predloška|Jana Gazdek|9.1.2025|
+|1.1|Popravljene pogreške iz 1. revizije.|Jana Gazdek|10.12.2024|
+|1.2|Dodana nova poglavlja i prepravljen ostatak dokumentacije prema novoj verziji predloška.|Jana Gazdek|9.1.2025|
+|1.3|Raspisan predložak za ispitne slučajeve.|Jana Gazdek|14.1.2025|
