@@ -46,34 +46,35 @@ ii. Dogovor za usavršavanje alfa verzije aplikacije - ostale funkcionalnosti ko
 iii. Dogovor za ispitivanje aplikacije - kako provesti i dokumentirati ispitivanje <br/>
 
 # Plan rada
-|Zadatak|14.10-21.10|21.10-28.10|28.10-3.11|3.11-11.11|11.11-15.11|10.12-18.12|18.12-5.1|5.1-15.1|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Planiranje|Razumjeti ideju projekta i postaviti osnovne ciljeve, podjela poslova|Razraditi zahtjeve i implementaciju sustava, pisati potrebnu dokumentaciju|Nadopunjavanje dokumentacije, detaljnija razrada zahtjeva, izrada baze podataka|Izrada Figma sučelja i razrada baze podataka|Finalni dogovori za izradu frontenda i backenda te deployment aplikacije|Plan rada za 2. ciklus|||
-|Dokumentiranje|Napraviti predložak, napisati opis projektnog zadatka|Napisati analizu zahtjeva i specifikacije zahtjeva sustava|Usavršiti zahtjeve i UML dijagrame|Dodati arhitekturu i dizajn sustava|Razrada arhitekture i dovršavanje dokumentacije za 1. reviziju|Popravljene pogreške iz prve predaje||Preurediti dokumentaciju da odgovara novom predlošku|
-|Izrada baze podataka|||Započeti izradu baze podataka|Nadopuna baze podataka po potrebi||Razrada baze podataka|Razrada i testiranje baze podataka|Razrada i testiranje baze podataka|
-|Frontend||||Napraviti login i homepage|Deployment frontenda|Nastavak rada na frontendu|Dodati fronted za ostatak aplikacije|Ispitivanje i popravak frontenda|
-|Backend||||Implementirati login putem sustava za autentifikaciju|Deployment backenda|Nastavak rada na backendu|Dodati backend za ostatak aplikacije|Ispitivanje i popravak backenda|
-|Deployment|||||Omogućiti deployment aplikacije||||
+|Zadatak|14.10-21.10|21.10-28.10|28.10-3.11|3.11-11.11|11.11-15.11|10.12-18.12|18.12-5.1|5.1-15.1|15.1-24.1|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Planiranje|Razumjeti ideju projekta i postaviti osnovne ciljeve, podjela poslova|Razraditi zahtjeve i implementaciju sustava, pisati potrebnu dokumentaciju|Nadopunjavanje dokumentacije, detaljnija razrada zahtjeva, izrada baze podataka|Izrada Figma sučelja i razrada baze podataka|Finalni dogovori za izradu frontenda i backenda te deployment aplikacije|Plan rada za 2. ciklus|||Završni planovi za dovršetak aplikacije|
+|Dokumentiranje|Napraviti predložak, napisati opis projektnog zadatka|Napisati analizu zahtjeva i specifikacije zahtjeva sustava|Usavršiti zahtjeve i UML dijagrame|Dodati arhitekturu i dizajn sustava|Razrada arhitekture i dovršavanje dokumentacije za 1. reviziju|Popravljene pogreške iz prve predaje||Preurediti dokumentaciju da odgovara novom predlošku|Dokumentirati sve što je potrebno za 2. reviziju|
+|Izrada baze podataka|||Započeti izradu baze podataka|Nadopuna baze podataka po potrebi||Razrada baze podataka|Razrada i testiranje baze podataka|Razrada i testiranje baze podataka||
+|Frontend||||Napraviti login i homepage|Deployment frontenda|Nastavak rada na frontendu|Dodati fronted za ostatak aplikacije|Ispitivanje i popravak frontenda|Ispitivanje i popravak frontenda|
+|Backend||||Implementirati login putem sustava za autentifikaciju|Deployment backenda|Nastavak rada na backendu|Dodati backend za ostatak aplikacije|Ispitivanje i popravak backenda|Ispitivanje i popravak backenda|
+|Deployment|||||Omogućiti deployment aplikacije||||Omogućiti deployment aplikacije|
 # Tablica aktivnosti
 **_Kontinuirano osvježavanje_**<br/><br/>
 _Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po aktivnosti._
 ||Juraj Čižić|Jana Gazdek|Siniša Horvatić|Jana Jovanović|Roko Markov|Damjan Popović|Filip Vuletić-Antić|
 |---------|-----------|-----------|---------------|--------------|-----------|--------------|-------------------|
-|Upravljanje projektom||5||0.5|
+|Upravljanje projektom||15||0.5|
 |Opis projektnog zadatka||2|
 |Funkcionalni zahtjevi||3|
 |Opis pojedinih obrazaca||4|
 |Dijagram obrazaca||3|
 |Sekvencijski dijagrami||4|
 |Opis ostalih zahtjeva||2|
-|Arhitektura i dizajn sustava|2|1|0.5|2|2.5|2.5|2|
+|Arhitektura i dizajn sustava|2|2|0.5|2|2.5|2.5|2|
 |Baze podataka|||||5|5|
 |Dijagram razreda|1||1|
 |Dijagram aktivnosti|
+|Dijagaram stanja|
 |Dijagram komponenti|
 |Korištene tehnologije i alati|
 |Ispitivanje programskog rješenja|1|
-|Dijagram razmještaja|
+|Dijagram razmještaja||3|
 |Upute za puštanje u pogon|
 |Dnevnik sastajanja||0.5|
 |Zaključak i budući rad|
@@ -84,6 +85,7 @@ _Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe p
 |_Backend_|10|||||5|26|
 |_Frontend_|||38|2|||2|
 |_Figma_|||1|3|
+|_Izrada prezentacije_||||||||
 # Dijagram pregleda promjena
 Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom na stavku Contributors.
 
