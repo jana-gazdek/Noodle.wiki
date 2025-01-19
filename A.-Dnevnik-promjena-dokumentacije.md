@@ -14,3 +14,4 @@
 |1.1|Popravljene pogreške iz 1. revizije.|Jana Gazdek|10.12.2024|
 |1.2|Dodana nova poglavlja i prepravljen ostatak dokumentacije prema novoj verziji predloška.|Jana Gazdek|9.1.2025|
 |1.3|Raspisan predložak za ispitne slučajeve.|Jana Gazdek|14.1.2025|
+|1.4|Dodan dijagram razmještaja|Jana Gazdek|17.1.2025|
