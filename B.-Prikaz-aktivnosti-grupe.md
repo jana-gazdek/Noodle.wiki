@@ -31,7 +31,6 @@ ii. Dogovoren plan rada - razrada i rokovi za dodijeljene zadatke
 * Datum: 11. studenog 2024.
 * Prisustvovali: J.Čižić, J.Gazdek, S.Horvatić, J.Jovanović, R.Markov, D.Popović, F.Vuletić-Antić
 * Teme sastanka: <br/> i. Dogovor za arhitekturu sustava - raspravljanje o mogućim rješenjima i podjela posla za pisanje dokumentacije <br/> ii. Finalni dogovori - rasprava o detaljima koje treba popraviti prije 1. revizije
-<br/>
 
 7. sastanak: <br/>
 * Datum: 10. prosinca 2024.
