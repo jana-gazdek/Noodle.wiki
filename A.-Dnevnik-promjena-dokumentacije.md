@@ -15,3 +15,4 @@
 |1.2|Dodana nova poglavlja i prepravljen ostatak dokumentacije prema novoj verziji predloška.|Jana Gazdek|9.1.2025|
 |1.3|Raspisan predložak za ispitne slučajeve.|Jana Gazdek|14.1.2025|
 |1.4|Dodan dijagram razmještaja|Jana Gazdek|17.1.2025|
+|1.5|Dodan dijagram stanja i dijagram komponenti, započeto pisanje zaključka i korištenih tehnologija|Jana Gazdek|20.1.2025|
