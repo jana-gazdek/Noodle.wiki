@@ -79,10 +79,10 @@ _Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe p
 |Zaključak i budući rad|
 |Popis literature||0.5|
 |_Dodatne stavke kako smo podijelili izradu aplikacije_|
-|_Izrada baze podataka_|||||5|5|
-|_Spajanje s bazom podataka_|||2||9|12|2|
-|_Backend_|10|||||5|26|
-|_Frontend_|||38|2|||2|
+|_Izrada baze podataka_|||||6|6|
+|_Spajanje s bazom podataka_|||3||9|21|2|
+|_Backend_|78||2||15|7|41|
+|_Frontend_|||73|2|||2|
 |_Figma_|||1|3|
 |_Izrada prezentacije_||||||||
 # Dijagram pregleda promjena
