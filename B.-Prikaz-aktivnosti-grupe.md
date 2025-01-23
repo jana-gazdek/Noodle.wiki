@@ -44,6 +44,11 @@ ii. Dogovoren plan rada - razrada i rokovi za dodijeljene zadatke
 ii. Dogovor za usavršavanje alfa verzije aplikacije - ostale funkcionalnosti koje treba dodati u aplikaciju i popravak pogrešaka<br/>
 iii. Dogovor za ispitivanje aplikacije - kako provesti i dokumentirati ispitivanje <br/>
 
+9. sastanak: <br/>
+* Datum: 23. siječnja 2025.
+* Prisustvovali: J.Čižić, J.Gazdek, S.Horvatić, J.Jovanović, R.Markov, D.Popović, F.Vuletić-Antić
+* Teme sastanka: <br/> i. Zajedničko popravljanje pogrešaka i pisanje dokumentacije preko Discord poziva
+
 # Plan rada
 |Zadatak|14.10-21.10|21.10-28.10|28.10-3.11|3.11-11.11|11.11-15.11|10.12-18.12|18.12-5.1|5.1-15.1|15.1-24.1|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
