@@ -19,3 +19,6 @@
 |1.6|Mala promjena baze podataka da odgovara implementaciji. Dodan dio zaključka|Jana Gazdek|22.1.2025|
 |1.7|Popravljeni dijagrami stanja i dijagram aktivnosti. Dodani opisi dijagrama stanja, dijagrama aktivnosti i dijagrama razmještaja|Jana Gazdek|23.1.2025|
 |1.8|Dodano ispitivanje i upute za puštanje u pogon|Juraj Čižić|24.1.2025|
+|1.9|Dodan dijagram komponenti. Dodan zaključak|Jana Gazdek|24.1.2025|
+|1.10|Dodano korištene tehnologije i alati|Jana Jovanović|24.1.2025|
+|1.11|Dodan opis dijagrama komponenti|Juraj Čižić|24.1.2025|
