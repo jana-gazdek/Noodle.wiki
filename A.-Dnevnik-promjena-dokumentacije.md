@@ -22,3 +22,4 @@
 |1.9|Dodan dijagram komponenti. Dodan zaključak|Jana Gazdek|24.1.2025|
 |1.10|Dodano korištene tehnologije i alati|Jana Jovanović|24.1.2025|
 |1.11|Dodan opis dijagrama komponenti|Juraj Čižić|24.1.2025|
+|1.12|Dodani ažurirani dijagrami razreda|Juraj Čižić, Siniša Horvatić|24.1.2025|
