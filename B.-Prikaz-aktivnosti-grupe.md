@@ -81,7 +81,7 @@ _Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe p
 |Dijagram aktivnosti||4|
 |Dijagram stanja||7|
 |Dijagram komponenti||8|
-|Korištene tehnologije i alati||2|
+|Korištene tehnologije i alati||2||2|
 |Ispitivanje programskog rješenja|1||
 |Dijagram razmještaja||3|
 |Upute za puštanje u pogon|
@@ -93,8 +93,8 @@ _Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe p
 |_Spajanje s bazom podataka_|||3||9|30|2|
 |_Backend_|78||2||15|7|41|
 |_Algoritam za raspored_|||||32|||
-|_Frontend_|||73|2|||2|
-|_Figma_|||1|3|
+|_Frontend_|||73|14|||2|
+|_Figma_|||1|5|
 |_Izrada prezentacije_||5||||||
 # Dijagram pregleda promjena
 
