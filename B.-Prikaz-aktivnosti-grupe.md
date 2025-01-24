@@ -81,20 +81,20 @@ _Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe p
 |Dijagram aktivnosti||4|
 |Dijagram stanja||7|
 |Dijagram komponenti||8|
-|Korištene tehnologije i alati||2||2|
-|Ispitivanje programskog rješenja|1||
+|Korištene tehnologije i alati|1|2||3|
+|Ispitivanje programskog rješenja|3||
 |Dijagram razmještaja||3|
-|Upute za puštanje u pogon|
+|Upute za puštanje u pogon|1|||||1|
 |Dnevnik sastajanja||1.5|
 |Zaključak i budući rad||5|
 |Popis literature||0.5|
 |_Dodatne stavke kako smo podijelili izradu aplikacije_|
 |_Izrada baze podataka_|||||6|6|
-|_Spajanje s bazom podataka_|||3||9|30|2|
-|_Backend_|78||2||15|7|41|
-|_Algoritam za raspored_|||||32|||
-|_Frontend_|||73|14|||2|
-|_Figma_|||1|5|
+|_Spajanje s bazom podataka_|||3||16|30|11|
+|_Backend_|78||2||15|25|51|
+|_Algoritam za raspored_|||||32|11||
+|_Frontend_|||83|24|||12|
+|_Figma_|||1|8|
 |_Izrada prezentacije_||5||||||
 # Dijagram pregleda promjena
 
