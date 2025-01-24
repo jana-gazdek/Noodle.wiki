@@ -49,6 +49,11 @@ iii. Dogovor za ispitivanje aplikacije - kako provesti i dokumentirati ispitivan
 * Prisustvovali: J.Čižić, J.Gazdek, S.Horvatić, J.Jovanović, R.Markov, D.Popović, F.Vuletić-Antić
 * Teme sastanka: <br/> i. Zajedničko popravljanje pogrešaka i pisanje dokumentacije preko Discord poziva
 
+10. sastanak: <br/>
+* Datum: 24. siječnja 2025.
+* Prisustvovali: J.Čižić, J.Gazdek, S.Horvatić, J.Jovanović, R.Markov, D.Popović, F.Vuletić-Antić
+* Teme sastanka: <br/> i. Završno uređivanje aplikacije preko Discord poziva
+
 # Plan rada
 |Zadatak|14.10-21.10|21.10-28.10|28.10-3.11|3.11-11.11|11.11-15.11|10.12-18.12|18.12-5.1|5.1-15.1|15.1-24.1|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -63,25 +68,25 @@ iii. Dogovor za ispitivanje aplikacije - kako provesti i dokumentirati ispitivan
 _Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po aktivnosti._
 ||Juraj Čižić|Jana Gazdek|Siniša Horvatić|Jana Jovanović|Roko Markov|Damjan Popović|Filip Vuletić-Antić|
 |---------|-----------|-----------|---------------|--------------|-----------|--------------|-------------------|
-|Upravljanje projektom||15||0.5|
-|Opis projektnog zadatka||2|
-|Funkcionalni zahtjevi||3|
-|Opis pojedinih obrazaca||4|
-|Dijagram obrazaca||3|
-|Sekvencijski dijagrami||4|
-|Opis ostalih zahtjeva||2|
-|Arhitektura i dizajn sustava|2|2|0.5|2|2.5|2.5|2|
-|Baze podataka|||||5|5|
+|Upravljanje projektom||20||0.5|
+|Opis projektnog zadatka||4|
+|Funkcionalni zahtjevi||5|
+|Opis pojedinih obrazaca||8|
+|Dijagram obrazaca||6|
+|Sekvencijski dijagrami||5|
+|Opis ostalih zahtjeva||4|
+|Arhitektura i dizajn sustava|4|2|0.5|2|2.5|2.5|2|
+|Baze podataka||1|||5|5|
 |Dijagram razreda|1||1|
-|Dijagram aktivnosti|
-|Dijagaram stanja|
-|Dijagram komponenti|
-|Korištene tehnologije i alati|
-|Ispitivanje programskog rješenja|1|
+|Dijagram aktivnosti||4|
+|Dijagram stanja||7|
+|Dijagram komponenti||8|
+|Korištene tehnologije i alati||2|
+|Ispitivanje programskog rješenja|1||
 |Dijagram razmještaja||3|
 |Upute za puštanje u pogon|
-|Dnevnik sastajanja||0.5|
-|Zaključak i budući rad|
+|Dnevnik sastajanja||1.5|
+|Zaključak i budući rad||5|
 |Popis literature||0.5|
 |_Dodatne stavke kako smo podijelili izradu aplikacije_|
 |_Izrada baze podataka_|||||6|6|
@@ -89,11 +94,19 @@ _Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe p
 |_Backend_|78||2||15|7|41|
 |_Frontend_|||73|2|||2|
 |_Figma_|||1|3|
-|_Izrada prezentacije_||||||||
+|_Izrada prezentacije_||5||||||
 # Dijagram pregleda promjena
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom na stavku Contributors.
+
 
 # Ključni izazovi i rješenja
-* Zaključno
-* Opis izazova
-* Rješenja
+### Zaključno
+Aplikacija Noodle nije samo tehnički projekt, već i rezultat timskog rada, prilagodbe izazovima i korištenja naučenih vještina. Tijekom izrade smo stekli vrijedna iskustva koja će nam služiti u budućim projektima i koja su nam pomogla da proširimo naše znanje. Sama aplikacija prikazuje korak naprijed u digitalizaciji školskog sustava i stvaranju efikasnih rješenja koja olakšavaju obrazovanje za učenike i nastavnike. 
+### Opis izazova
+**1. Kašnjenje u razvoju:** Tijekom razvoja aplikacije Noodle, vremenska ograničenja predstavljala su izazov, posebno zbog paralelnih obaveza na fakultetu i rada u timu. Neki moduli, poput osmišljanja algoritma za raspored ili integracije s vanjskim autentifikatorom OAuth2.0, zahtijevali su više vremena nego što je planirano. <br/>
+**2. Tehnički problemi:**
+Poteškoće s integracijom frontenda (React) i poslužitelja zbog problema u komunikaciji API-ja. Postavljanje baze podataka za praćenje statistike pregleda materijala, pri čemu su optimizacija i sigurnost podataka zahtijevale dodatnu pažnju.<br/>
+**3. Razjašnjavanje zahtjeva:** Povremeno je dolazilo do nejasnoća u definiranju funkcionalnosti i usklađenosti s implementacijom. 
+### Rješenja
+**1. Efikasnija raspodjela zadataka:** Pred kraj projekta bilo je potrebno raditi malo više, a spavati malo manje, ali smo uspjeli implementirati sve funkcionalnosti i uspješno izradili aplikaciju.<br/>
+**2. Istraživanje:** Sve tehničke probleme riješili smo s jako puno debuggiranja, istraživanja i međusobne komunikacije. <br/>
+**3. Povećana komunikacija:** Uveli smo češće sastanke i više komunicirali o tome kako bismo htjeli da aplikacija implementira određene aktivnosti kako bismo došli do rješenja s kojim se svi slažu. 
