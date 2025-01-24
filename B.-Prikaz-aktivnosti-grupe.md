@@ -77,7 +77,7 @@ _Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe p
 |Opis ostalih zahtjeva||4|
 |Arhitektura i dizajn sustava|4|2|0.5|2|2.5|2.5|2|
 |Baze podataka||1|||5|5|
-|Dijagram razreda|1||1|
+|Dijagram razreda|4||1|
 |Dijagram aktivnosti||4|
 |Dijagram stanja||7|
 |Dijagram komponenti||8|
