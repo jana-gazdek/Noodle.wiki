@@ -97,7 +97,13 @@ _Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe p
 |_Figma_|||1|8|
 |_Izrada prezentacije_||5||||||
 # Dijagram pregleda promjena
-
+<img width="445" alt="Screenshot 2025-01-24 at 23 00 22" src="https://github.com/user-attachments/assets/89d29e75-7e52-4cb9-be1b-50c057fa6a75" />
+<img width="445" alt="Screenshot 2025-01-24 at 23 00 28" src="https://github.com/user-attachments/assets/dff65730-7045-45de-91c4-3dc7fc2d68f1" />
+<img width="445" alt="Screenshot 2025-01-24 at 23 00 34" src="https://github.com/user-attachments/assets/8252876e-24eb-4820-ac98-316c08ca172c" />
+<img width="445" alt="Screenshot 2025-01-24 at 23 00 39" src="https://github.com/user-attachments/assets/5247b740-e039-4288-b491-f16d1b1ff7e3" />
+<img width="445" alt="Screenshot 2025-01-24 at 23 00 46" src="https://github.com/user-attachments/assets/e3c161fa-e829-4b3d-a191-903ee7ab8d24" />
+<img width="445" alt="Screenshot 2025-01-24 at 23 00 53" src="https://github.com/user-attachments/assets/6a7f9cfe-ce72-4efc-a704-d54898fdfb7c" />
+<img width="445" alt="Screenshot 2025-01-24 at 23 01 02" src="https://github.com/user-attachments/assets/7cd98a53-d359-49c8-9318-fcb1a0a1dec3" />
 
 # Ključni izazovi i rješenja
 ### Zaključno
