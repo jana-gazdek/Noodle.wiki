@@ -56,19 +56,19 @@ iii. Dogovor za ispitivanje aplikacije - kako provesti i dokumentirati ispitivan
 
 # Plan rada
 |Zadatak|14.10-21.10|21.10-28.10|28.10-3.11|3.11-11.11|11.11-15.11|10.12-18.12|18.12-5.1|5.1-15.1|15.1-24.1|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Planiranje|Razumjeti ideju projekta i postaviti osnovne ciljeve, podjela poslova|Razraditi zahtjeve i implementaciju sustava, pisati potrebnu dokumentaciju|Nadopunjavanje dokumentacije, detaljnija razrada zahtjeva, izrada baze podataka|Izrada Figma sučelja i razrada baze podataka|Finalni dogovori za izradu frontenda i backenda te deployment aplikacije|Plan rada za 2. ciklus|||Završni planovi za dovršetak aplikacije|
-|Dokumentiranje|Napraviti predložak, napisati opis projektnog zadatka|Napisati analizu zahtjeva i specifikacije zahtjeva sustava|Usavršiti zahtjeve i UML dijagrame|Dodati arhitekturu i dizajn sustava|Razrada arhitekture i dovršavanje dokumentacije za 1. reviziju|Popravljene pogreške iz prve predaje||Preurediti dokumentaciju da odgovara novom predlošku|Dokumentirati sve što je potrebno za 2. reviziju|
-|Izrada baze podataka|||Započeti izradu baze podataka|Nadopuna baze podataka po potrebi||Razrada baze podataka|Razrada i testiranje baze podataka|Razrada i testiranje baze podataka||
-|Frontend||||Napraviti login i homepage|Deployment frontenda|Nastavak rada na frontendu|Dodati fronted za ostatak aplikacije|Ispitivanje i popravak frontenda|Ispitivanje i popravak frontenda|
-|Backend||||Implementirati login putem sustava za autentifikaciju|Deployment backenda|Nastavak rada na backendu|Dodati backend za ostatak aplikacije|Ispitivanje i popravak backenda|Ispitivanje i popravak backenda|
-|Deployment|||||Omogućiti deployment aplikacije||||Omogućiti deployment aplikacije|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|`Planiranje`|Razumjeti ideju projekta i postaviti osnovne ciljeve, podjela poslova|Razraditi zahtjeve i implementaciju sustava, pisati potrebnu dokumentaciju|Nadopunjavanje dokumentacije, detaljnija razrada zahtjeva, izrada baze podataka|Izrada Figma sučelja i razrada baze podataka|Finalni dogovori za izradu frontenda i backenda te deployment aplikacije|Plan rada za 2. ciklus|Planiranje detalja za funkcionalnost aplikacije||Završni planovi za dovršetak aplikacije|
+|`Dokumentiranje`|Napraviti predložak, napisati opis projektnog zadatka|Napisati analizu zahtjeva i specifikacije zahtjeva sustava|Usavršiti zahtjeve i UML dijagrame|Dodati arhitekturu i dizajn sustava|Razrada arhitekture i dovršavanje dokumentacije za 1. reviziju|Popravljene pogreške iz prve predaje||Preurediti dokumentaciju da odgovara novom predlošku|Dokumentirati sve što je potrebno za 2. reviziju|
+|`Izrada baze podataka`|||Započeti izradu baze podataka|Nadopuna baze podataka po potrebi||Razrada baze podataka|Razrada i testiranje baze podataka|Razrada i testiranje baze podataka||
+|`Frontend`||||Napraviti login i homepage|Deployment frontenda|Nastavak rada na frontendu|Dodati fronted za ostatak aplikacije|Ispitivanje i popravak frontenda|Ispitivanje i popravak frontenda|
+|`Backend`||||Implementirati login putem sustava za autentifikaciju|Deployment backenda|Nastavak rada na backendu|Dodati backend za ostatak aplikacije|Ispitivanje i popravak backenda|Ispitivanje i popravak backenda|
+|`Deployment`|||||Omogućiti deployment aplikacije||||Omogućiti deployment aplikacije|
 # Tablica aktivnosti
 **_Kontinuirano osvježavanje_**<br/><br/>
 _Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po aktivnosti._
 ||Juraj Čižić|Jana Gazdek|Siniša Horvatić|Jana Jovanović|Roko Markov|Damjan Popović|Filip Vuletić-Antić|
 |---------|-----------|-----------|---------------|--------------|-----------|--------------|-------------------|
-|Upravljanje projektom||20||0.5|
+|Upravljanje projektom||15||0.5|
 |Opis projektnog zadatka||4|
 |Funkcionalni zahtjevi||5|
 |Opis pojedinih obrazaca||8|
